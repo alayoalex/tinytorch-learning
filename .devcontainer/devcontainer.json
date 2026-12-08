@@ -1,0 +1,29 @@
+{
+    "name": "TinyTorch",
+    "build": {
+        "dockerfile": "../Dockerfile",
+        "context": "../"
+    },
+    "postCreateCommand": "bash .devcontainer/postCreate.sh",
+    "mounts": [
+        "source=tinytorch-home,target=/root/.tinytorch,type=volume"
+    ],
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "quarto.quarto",
+                "ms-azuretools.vscode-docker",
+                "ms-python.python",
+                "ms-vscode-remote.remote-containers",
+                "yzhang.markdown-all-in-one",
+                "redhat.vscode-yaml",
+                "ms-toolsai.jupyter",
+                "hediet.vscode-drawio"
+            ],
+            "settings": {
+                "python.defaultInterpreterPath": "${containerWorkspaceFolder}/tinytorch/.venv/bin/python",
+                "python.terminal.activateEnvironment": true
+            }
+        }
+    }
+}
