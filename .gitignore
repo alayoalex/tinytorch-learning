@@ -199,3 +199,4 @@ site/_build/
 
 # Generated benchmark outputs
 .tito/benchmarks/
+debug.log
